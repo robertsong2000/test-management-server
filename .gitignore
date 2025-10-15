@@ -1,0 +1,338 @@
+# Compiled class file
+*.class
+
+# Log file
+*.log
+
+# BlueJ files
+*.ctxt
+
+# Mobile Tools for Java (J2ME)
+.mtj.tmp/
+
+# Package Files #
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
+hs_err_pid*
+replay_pid*
+
+# Maven
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# Spring Boot
+.mvn/
+mvnw
+mvnw.cmd
+
+# IDE
+.idea/
+*.iws
+*.iml
+*.ipr
+.vscode/
+*.code-workspace
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+
+# Node.js build outputs
+dist/
+build/
+.nuxt/
+.output/
+.vite/
+.cache/
+.temp/
+
+# Node.js environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Package manager lock files (keep one, uncomment the one you use)
+# npm
+package-lock.json
+# yarn
+# yarn.lock
+# pnpm
+# pnpm-lock.yaml
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+*.lcov
+
+# nyc test coverage
+.nyc_output
+
+# Dependency directories
+jspm_packages/
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# Optional REPL history
+.node_repl_history
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity
+
+# dotenv environment variables file
+.env.test
+
+# parcel-bundler cache (https://parceljs.org/)
+.cache
+.parcel-cache
+
+# Next.js build output
+.next
+
+# Nuxt.js build / generate output
+.nuxt
+
+# Gatsby files
+.cache/
+public
+
+# Storybook build outputs
+.out
+.storybook-out
+
+# Temporary folders
+tmp/
+temp/
+
+# Logs (backend and frontend specific)
+backend.log
+frontend.log
+access.log
+error.log
+debug.log
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+*.h2.db
+
+# Docker
+.dockerignore
+
+# Application logs
+logs/
+*.logs
+
+# Runtime configuration
+application-dev.yml
+application-test.yml
+application-prod.yml
+
+# Backup files
+*.bak
+*.backup
+*.old
+
+# Test reports
+test-results/
+test-reports/
+reports/
+
+# Profiling data
+*.prof
+
+# Application specific
+test-management-server-*.jar
+spring-boot-app.jar
+app.jar
+
+# Agent logs and data
+agent-logs/
+agent-data/
+agent-workspace/
+
+# Test artifacts
+test-artifacts/
+test-results/
+reports/
+coverage/
+
+# CI/CD pipeline files
+.gitlab-ci-local.yml
+.gitlab-ci-backup.yml
+
+# Local development files
+local-dev/
+dev-config/
+
+# Monitoring and metrics
+metrics/
+monitoring/
+
+# Documentation build
+docs/build/
+docs/_build/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# Pyenv
+.python-version
+
+# pipenv
+#   According to pypa/pipenv#598, it is recommended to include Pipfile.lock in version control.
+#   However, in case of collaboration, if having platform-specific dependencies or dependencies
+#   having no cross-platform support, pipenv may install dependencies that don't work, or not
+#   install all needed dependencies.
+#Pipfile.lock
+
+# PEP 582
+__pypackages__/
+
+# Celery stuff
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath parsed files
+*.sage.py
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# Kubernetes
+*.kubeconfig
+
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+
+# Ansible
+*.retry
+roles/
+*.vault_pass
+
+# Local configuration overrides
+config/local/
+config/dev/
+config/test/
+config/prod/
+
+# Temporary files
+*.tmp
+*.temp
+*~
+.#*
+\#*#
+.#.DS_Store
+
+# Editor backup files
+*.bak
+*.backup
+*.orig
+*.swp
+*.swo
+
+# Generated documentation
+javadoc/
+apidocs/
+
+# Application runtime
+runtime/
+run/
+work/
+
+# Local database dumps
+*.sql
+*.dump
+
+# SSL certificates
+*.pem
+*.key
+*.crt
+*.csr
+
+# Secrets and sensitive data
+secrets/
+.secrets
+*.env.secret
+*.keytab
+
+# Performance profiling
+*.prof
+*.pprof
+
+# Load testing
+jmeter-reports/
+load-test-results/
+
+# Backup and archive
+archives/
+backups/
+*.zip
+*.tar
+*.tar.gz
+*.tar.bz2
+*.7z
+
+# Local development tools
+dev-tools/
+local-tools/
